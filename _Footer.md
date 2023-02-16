@@ -1,0 +1,1 @@
+![LAS TIC Y LA EDUCACIÓN](https://cudc.edu.mx/wp-content/uploads/2022/04/TIC-y-Educacion-CUDC-scaled.jpg)
