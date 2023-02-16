@@ -1,0 +1,2 @@
+[sandrapozo,+Gestor_a+de+la+revista,+16.+IMPORTANCIA+DE+LAS+TIC+EN+LA+ENSEÍ‘ANZA+....pdf](https://github.com/Melanimj/EVALUACIONES-INTERACTIVAS-MELANI-/files/10752020/sandrapozo.%2BGestor_a%2Bde%2Bla%2Brevista.%2B16.%2BIMPORTANCIA%2BDE%2BLAS%2BTIC%2BEN%2BLA%2BENSEI.ANZA%2B.pdf)
+[SiProfe-TIC-aplicadas.pdf](https://github.com/Melanimj/EVALUACIONES-INTERACTIVAS-MELANI-/files/10752021/SiProfe-TIC-aplicadas.pdf)
